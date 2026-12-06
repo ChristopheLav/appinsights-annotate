@@ -1,6 +1,6 @@
 ---
 name: uuid
-version: 14.0.2
+version: 14.0.3
 type: npm
 summary: RFC9562 UUIDs
 homepage:

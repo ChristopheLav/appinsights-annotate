@@ -1,7 +1,6 @@
-import typescriptEslint from "@typescript-eslint/eslint-plugin";
+import typescriptEslint from "typescript-eslint";
 import stylisticTs from "@stylistic/eslint-plugin-ts";
 import globals from "globals";
-import tsParser from "@typescript-eslint/parser";
 
 export default [{
     ignores: ["**/dist/", "**/lib/", "**/node_modules/"],
@@ -9,7 +8,7 @@ export default [{
     files: ["**/*.ts"],
 
     plugins: {
-        "@typescript-eslint": typescriptEslint,
+        "@typescript-eslint": typescriptEslint.plugin,
         "@stylistic/ts": stylisticTs,
     },
 
@@ -18,7 +17,7 @@ export default [{
             ...globals.node,
         },
 
-        parser: tsParser,
+        parser: typescriptEslint.parser,
         ecmaVersion: 9,
         sourceType: "module",
 
